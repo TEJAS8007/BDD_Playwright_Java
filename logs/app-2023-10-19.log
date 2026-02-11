@@ -1,0 +1,271 @@
+[INFO ] 2023-10-19 20:03:19.672 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:03:19.716 [main] StepDef - Login title Matched
+[INFO ] 2023-10-19 20:03:19.728 [main] StepDef - Login url Matched
+[INFO ] 2023-10-19 20:03:19.821 [main] StepDef - Login username password Matched
+[INFO ] 2023-10-19 20:03:19.936 [main] StepDef - Succesfully Passed login details
+[INFO ] 2023-10-19 20:03:20.181 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:03:20.256 [main] StepDef - Product Page title Matched
+[INFO ] 2023-10-19 20:03:20.258 [main] StepDef - Product Page url Matched
+[INFO ] 2023-10-19 20:03:20.290 [main] StepDef - product page logo Matched
+[INFO ] 2023-10-19 20:03:20.314 [main] StepDef - validated all product filter text
+[INFO ] 2023-10-19 20:03:20.331 [main] StepDef - validated all product footer text
+[INFO ] 2023-10-19 20:03:20.346 [main] StepDef - product page products Matched
+[INFO ] 2023-10-19 20:03:20.600 [main] StepDef - click on product link
+[INFO ] 2023-10-19 20:03:20.616 [main] StepDef - product price matched
+[INFO ] 2023-10-19 20:03:20.971 [main] StepDef - click on continue shopping button
+[INFO ] 2023-10-19 20:03:20.998 [main] StepDef - product in cart Matched
+[INFO ] 2023-10-19 20:03:21.247 [main] StepDef - click on checkout button
+[INFO ] 2023-10-19 20:03:21.293 [main] StepDef - Address Page title Matched
+[INFO ] 2023-10-19 20:03:21.296 [main] StepDef - Address url title Matched
+[INFO ] 2023-10-19 20:03:21.316 [main] StepDef - Address Page logo found
+[INFO ] 2023-10-19 20:03:21.333 [main] StepDef - Address Page header found
+[INFO ] 2023-10-19 20:03:21.344 [main] StepDef - validated footer links
+[INFO ] 2023-10-19 20:03:21.734 [main] StepDef - Succesfully validated address Details
+[INFO ] 2023-10-19 20:03:21.834 [main] StepDef - Payment Page title Matched
+[INFO ] 2023-10-19 20:03:21.836 [main] StepDef - Payment Page url Matched
+[INFO ] 2023-10-19 20:03:21.853 [main] StepDef - Payment Page logo found
+[INFO ] 2023-10-19 20:03:21.866 [main] StepDef - Payment Page Header found
+[INFO ] 2023-10-19 20:03:21.877 [main] StepDef - validated payment page footer links
+[INFO ] 2023-10-19 20:03:21.894 [main] StepDef - Payment Page information found
+[INFO ] 2023-10-19 20:03:21.910 [main] StepDef - Payment Page Shippinginformation found
+[INFO ] 2023-10-19 20:03:22.007 [main] StepDef - Payment Page price Matched
+[INFO ] 2023-10-19 20:03:22.035 [main] StepDef - ConfirmOrder Page title Matched
+[INFO ] 2023-10-19 20:03:22.037 [main] StepDef - ConfirmOrder url  Matched
+[INFO ] 2023-10-19 20:03:22.044 [main] StepDef - ConfirmOrder page logo Matched
+[INFO ] 2023-10-19 20:03:22.054 [main] StepDef - ConfirmOrder page header Matched
+[INFO ] 2023-10-19 20:03:22.062 [main] StepDef - validated footer links
+[INFO ] 2023-10-19 20:03:22.074 [main] StepDef - ConfirmOrder page message Matched
+[INFO ] 2023-10-19 20:03:22.087 [main] StepDef - ConfirmOrder page delievery message Matched
+[INFO ] 2023-10-19 20:14:22.860 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:21:45.185 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:21:45.568 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:21:50.838 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:21:51.162 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:21:56.002 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:21:56.356 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:22:01.923 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:22:02.316 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:22:08.296 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:22:08.665 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:22:14.617 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:22:14.961 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:23:23.835 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:23:28.498 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:23:33.167 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:23:37.859 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:23:43.111 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:25:04.043 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:25:09.105 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:25:13.900 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:30:10.596 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:30:11.106 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:30:16.509 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:30:16.822 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:30:21.194 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:30:21.583 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:30:26.698 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:30:32.186 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:30:36.901 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:30:37.379 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:30:42.086 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:30:42.526 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:33:17.931 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:33:18.384 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:33:23.235 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:33:23.617 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:33:28.322 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:33:28.704 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:33:33.794 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:33:39.260 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:33:44.079 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:33:44.476 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:33:49.575 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:33:50.000 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:33:55.193 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:33:55.229 [main] StepDef - Login title Matched
+[INFO ] 2023-10-19 20:33:55.230 [main] StepDef - Login url Matched
+[INFO ] 2023-10-19 20:33:55.336 [main] StepDef - Login username password Matched
+[INFO ] 2023-10-19 20:33:55.475 [main] StepDef - Succesfully Passed login details
+[INFO ] 2023-10-19 20:33:55.713 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:33:55.996 [main] StepDef - Product Page title Matched
+[INFO ] 2023-10-19 20:33:55.996 [main] StepDef - Product Page url Matched
+[INFO ] 2023-10-19 20:33:56.066 [main] StepDef - product page logo Matched
+[INFO ] 2023-10-19 20:33:56.083 [main] StepDef - validated all product filter text
+[INFO ] 2023-10-19 20:33:56.099 [main] StepDef - validated all product footer text
+[INFO ] 2023-10-19 20:33:56.128 [main] StepDef - product page products Matched
+[INFO ] 2023-10-19 20:33:56.271 [main] StepDef - click on product link
+[INFO ] 2023-10-19 20:33:56.291 [main] StepDef - product price matched
+[INFO ] 2023-10-19 20:33:56.568 [main] StepDef - click on continue shopping button
+[INFO ] 2023-10-19 20:33:56.575 [main] StepDef - product in cart Matched
+[INFO ] 2023-10-19 20:33:56.718 [main] StepDef - click on checkout button
+[INFO ] 2023-10-19 20:33:56.754 [main] StepDef - Address Page title Matched
+[INFO ] 2023-10-19 20:33:56.755 [main] StepDef - Address url title Matched
+[INFO ] 2023-10-19 20:33:56.772 [main] StepDef - Address Page logo found
+[INFO ] 2023-10-19 20:33:56.795 [main] StepDef - Address Page header found
+[INFO ] 2023-10-19 20:33:56.805 [main] StepDef - validated footer links
+[INFO ] 2023-10-19 20:33:57.067 [main] StepDef - Succesfully validated address Details
+[INFO ] 2023-10-19 20:33:57.089 [main] StepDef - Payment Page title Matched
+[INFO ] 2023-10-19 20:33:57.091 [main] StepDef - Payment Page url Matched
+[INFO ] 2023-10-19 20:33:57.106 [main] StepDef - Payment Page logo found
+[INFO ] 2023-10-19 20:33:57.118 [main] StepDef - Payment Page Header found
+[INFO ] 2023-10-19 20:33:57.129 [main] StepDef - validated payment page footer links
+[INFO ] 2023-10-19 20:33:57.144 [main] StepDef - Payment Page information found
+[INFO ] 2023-10-19 20:33:57.157 [main] StepDef - Payment Page Shippinginformation found
+[INFO ] 2023-10-19 20:33:57.268 [main] StepDef - Payment Page price Matched
+[INFO ] 2023-10-19 20:33:57.303 [main] StepDef - ConfirmOrder Page title Matched
+[INFO ] 2023-10-19 20:33:57.317 [main] StepDef - ConfirmOrder url  Matched
+[INFO ] 2023-10-19 20:33:57.325 [main] StepDef - ConfirmOrder page logo Matched
+[INFO ] 2023-10-19 20:33:57.337 [main] StepDef - ConfirmOrder page header Matched
+[INFO ] 2023-10-19 20:33:57.349 [main] StepDef - validated footer links
+[INFO ] 2023-10-19 20:33:57.363 [main] StepDef - ConfirmOrder page message Matched
+[INFO ] 2023-10-19 20:33:57.376 [main] StepDef - ConfirmOrder page delievery message Matched
+[INFO ] 2023-10-19 20:42:12.561 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:42:13.050 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:42:17.914 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:42:18.216 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:42:22.885 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:42:23.405 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:42:28.626 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:42:34.141 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:42:38.593 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:42:39.035 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:42:43.858 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:42:44.350 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:42:49.178 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:42:49.218 [main] StepDef - Login title Matched
+[INFO ] 2023-10-19 20:42:49.219 [main] StepDef - Login url Matched
+[INFO ] 2023-10-19 20:42:49.328 [main] StepDef - Login username password Matched
+[INFO ] 2023-10-19 20:42:49.469 [main] StepDef - Succesfully Passed login details
+[INFO ] 2023-10-19 20:42:49.689 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:42:49.777 [main] StepDef - Product Page title Matched
+[INFO ] 2023-10-19 20:42:49.781 [main] StepDef - Product Page url Matched
+[INFO ] 2023-10-19 20:42:49.844 [main] StepDef - product page logo Matched
+[INFO ] 2023-10-19 20:42:49.876 [main] StepDef - validated all product filter text
+[INFO ] 2023-10-19 20:42:49.893 [main] StepDef - validated all product footer text
+[INFO ] 2023-10-19 20:42:49.920 [main] StepDef - product page products Matched
+[INFO ] 2023-10-19 20:42:50.109 [main] StepDef - click on product link
+[INFO ] 2023-10-19 20:42:50.118 [main] StepDef - product price matched
+[INFO ] 2023-10-19 20:42:50.374 [main] StepDef - click on continue shopping button
+[INFO ] 2023-10-19 20:42:50.382 [main] StepDef - product in cart Matched
+[INFO ] 2023-10-19 20:42:50.495 [main] StepDef - click on checkout button
+[INFO ] 2023-10-19 20:42:50.518 [main] StepDef - Address Page title Matched
+[INFO ] 2023-10-19 20:42:50.519 [main] StepDef - Address url title Matched
+[INFO ] 2023-10-19 20:42:50.538 [main] StepDef - Address Page logo found
+[INFO ] 2023-10-19 20:42:50.570 [main] StepDef - Address Page header found
+[INFO ] 2023-10-19 20:42:50.583 [main] StepDef - validated footer links
+[INFO ] 2023-10-19 20:42:50.872 [main] StepDef - Succesfully validated address Details
+[INFO ] 2023-10-19 20:42:50.897 [main] StepDef - Payment Page title Matched
+[INFO ] 2023-10-19 20:42:50.899 [main] StepDef - Payment Page url Matched
+[INFO ] 2023-10-19 20:42:50.912 [main] StepDef - Payment Page logo found
+[INFO ] 2023-10-19 20:42:50.924 [main] StepDef - Payment Page Header found
+[INFO ] 2023-10-19 20:42:50.932 [main] StepDef - validated payment page footer links
+[INFO ] 2023-10-19 20:42:50.948 [main] StepDef - Payment Page information found
+[INFO ] 2023-10-19 20:42:50.959 [main] StepDef - Payment Page Shippinginformation found
+[INFO ] 2023-10-19 20:42:51.053 [main] StepDef - Payment Page price Matched
+[INFO ] 2023-10-19 20:42:51.077 [main] StepDef - ConfirmOrder Page title Matched
+[INFO ] 2023-10-19 20:42:51.080 [main] StepDef - ConfirmOrder url  Matched
+[INFO ] 2023-10-19 20:42:51.088 [main] StepDef - ConfirmOrder page logo Matched
+[INFO ] 2023-10-19 20:42:51.094 [main] StepDef - ConfirmOrder page header Matched
+[INFO ] 2023-10-19 20:42:51.104 [main] StepDef - validated footer links
+[INFO ] 2023-10-19 20:42:51.116 [main] StepDef - ConfirmOrder page message Matched
+[INFO ] 2023-10-19 20:42:51.131 [main] StepDef - ConfirmOrder page delievery message Matched
+[INFO ] 2023-10-19 20:46:20.742 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:46:21.262 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:46:25.999 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:46:26.362 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:46:30.819 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:46:31.291 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:46:36.031 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:46:41.457 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:46:46.292 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:46:46.768 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:46:51.981 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:46:52.414 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:46:57.370 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 20:46:57.423 [main] StepDef - Login title Matched
+[INFO ] 2023-10-19 20:46:57.424 [main] StepDef - Login url Matched
+[INFO ] 2023-10-19 20:46:57.528 [main] StepDef - Login username password Matched
+[INFO ] 2023-10-19 20:46:57.670 [main] StepDef - Succesfully Passed login details
+[INFO ] 2023-10-19 20:46:57.978 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 20:46:58.150 [main] StepDef - Product Page title Matched
+[INFO ] 2023-10-19 20:46:58.155 [main] StepDef - Product Page url Matched
+[INFO ] 2023-10-19 20:46:58.191 [main] StepDef - product page logo Matched
+[INFO ] 2023-10-19 20:46:58.211 [main] StepDef - validated all product filter text
+[INFO ] 2023-10-19 20:46:58.227 [main] StepDef - validated all product footer text
+[INFO ] 2023-10-19 20:46:58.257 [main] StepDef - product page products Matched
+[INFO ] 2023-10-19 20:46:58.546 [main] StepDef - click on product link
+[INFO ] 2023-10-19 20:46:58.562 [main] StepDef - product price matched
+[INFO ] 2023-10-19 20:46:58.831 [main] StepDef - click on continue shopping button
+[INFO ] 2023-10-19 20:46:58.838 [main] StepDef - product in cart Matched
+[INFO ] 2023-10-19 20:46:58.945 [main] StepDef - click on checkout button
+[INFO ] 2023-10-19 20:46:58.965 [main] StepDef - Address Page title Matched
+[INFO ] 2023-10-19 20:46:58.967 [main] StepDef - Address url title Matched
+[INFO ] 2023-10-19 20:46:58.990 [main] StepDef - Address Page logo found
+[INFO ] 2023-10-19 20:46:59.003 [main] StepDef - Address Page header found
+[INFO ] 2023-10-19 20:46:59.011 [main] StepDef - validated footer links
+[INFO ] 2023-10-19 20:46:59.253 [main] StepDef - Succesfully validated address Details
+[INFO ] 2023-10-19 20:46:59.279 [main] StepDef - Payment Page title Matched
+[INFO ] 2023-10-19 20:46:59.280 [main] StepDef - Payment Page url Matched
+[INFO ] 2023-10-19 20:46:59.293 [main] StepDef - Payment Page logo found
+[INFO ] 2023-10-19 20:46:59.307 [main] StepDef - Payment Page Header found
+[INFO ] 2023-10-19 20:46:59.317 [main] StepDef - validated payment page footer links
+[INFO ] 2023-10-19 20:46:59.331 [main] StepDef - Payment Page information found
+[INFO ] 2023-10-19 20:46:59.347 [main] StepDef - Payment Page Shippinginformation found
+[INFO ] 2023-10-19 20:46:59.447 [main] StepDef - Payment Page price Matched
+[INFO ] 2023-10-19 20:46:59.477 [main] StepDef - ConfirmOrder Page title Matched
+[INFO ] 2023-10-19 20:46:59.479 [main] StepDef - ConfirmOrder url  Matched
+[INFO ] 2023-10-19 20:46:59.484 [main] StepDef - ConfirmOrder page logo Matched
+[INFO ] 2023-10-19 20:46:59.489 [main] StepDef - ConfirmOrder page header Matched
+[INFO ] 2023-10-19 20:46:59.498 [main] StepDef - validated footer links
+[INFO ] 2023-10-19 20:46:59.509 [main] StepDef - ConfirmOrder page message Matched
+[INFO ] 2023-10-19 20:46:59.521 [main] StepDef - ConfirmOrder page delievery message Matched
+[INFO ] 2023-10-19 21:04:58.194 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 21:04:58.744 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 21:05:03.642 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 21:05:04.021 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 21:05:08.880 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 21:05:09.287 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 21:05:14.386 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 21:05:19.800 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 21:05:24.768 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 21:05:25.231 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 21:05:31.945 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 21:05:32.556 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 21:05:38.879 [main] StepDef - Url Passed...
+[INFO ] 2023-10-19 21:05:38.914 [main] StepDef - Login title Matched
+[INFO ] 2023-10-19 21:05:38.915 [main] StepDef - Login url Matched
+[INFO ] 2023-10-19 21:05:39.054 [main] StepDef - Login username password Matched
+[INFO ] 2023-10-19 21:05:39.194 [main] StepDef - Succesfully Passed login details
+[INFO ] 2023-10-19 21:05:39.421 [main] StepDef - Clicked on login button
+[INFO ] 2023-10-19 21:05:39.488 [main] StepDef - Product Page title Matched
+[INFO ] 2023-10-19 21:05:39.489 [main] StepDef - Product Page url Matched
+[INFO ] 2023-10-19 21:05:39.546 [main] StepDef - product page logo Matched
+[INFO ] 2023-10-19 21:05:39.567 [main] StepDef - validated all product filter text
+[INFO ] 2023-10-19 21:05:39.639 [main] StepDef - validated all product footer text
+[INFO ] 2023-10-19 21:05:39.666 [main] StepDef - product page products Matched
+[INFO ] 2023-10-19 21:05:39.823 [main] StepDef - click on product link
+[INFO ] 2023-10-19 21:05:39.836 [main] StepDef - product price matched
+[INFO ] 2023-10-19 21:05:40.206 [main] StepDef - click on continue shopping button
+[INFO ] 2023-10-19 21:05:40.215 [main] StepDef - product in cart Matched
+[INFO ] 2023-10-19 21:05:40.472 [main] StepDef - click on checkout button
+[INFO ] 2023-10-19 21:05:40.491 [main] StepDef - Address Page title Matched
+[INFO ] 2023-10-19 21:05:40.492 [main] StepDef - Address url title Matched
+[INFO ] 2023-10-19 21:05:40.504 [main] StepDef - Address Page logo found
+[INFO ] 2023-10-19 21:05:40.526 [main] StepDef - Address Page header found
+[INFO ] 2023-10-19 21:05:40.536 [main] StepDef - validated footer links
+[INFO ] 2023-10-19 21:05:40.796 [main] StepDef - Succesfully validated address Details
+[INFO ] 2023-10-19 21:05:40.816 [main] StepDef - Payment Page title Matched
+[INFO ] 2023-10-19 21:05:40.817 [main] StepDef - Payment Page url Matched
+[INFO ] 2023-10-19 21:05:40.829 [main] StepDef - Payment Page logo found
+[INFO ] 2023-10-19 21:05:40.839 [main] StepDef - Payment Page Header found
+[INFO ] 2023-10-19 21:05:40.847 [main] StepDef - validated payment page footer links
+[INFO ] 2023-10-19 21:05:40.868 [main] StepDef - Payment Page information found
+[INFO ] 2023-10-19 21:05:40.883 [main] StepDef - Payment Page Shippinginformation found
+[INFO ] 2023-10-19 21:05:41.118 [main] StepDef - Payment Page price Matched
+[INFO ] 2023-10-19 21:05:41.157 [main] StepDef - ConfirmOrder Page title Matched
+[INFO ] 2023-10-19 21:05:41.161 [main] StepDef - ConfirmOrder url  Matched
+[INFO ] 2023-10-19 21:05:41.167 [main] StepDef - ConfirmOrder page logo Matched
+[INFO ] 2023-10-19 21:05:41.176 [main] StepDef - ConfirmOrder page header Matched
+[INFO ] 2023-10-19 21:05:41.185 [main] StepDef - validated footer links
+[INFO ] 2023-10-19 21:05:41.197 [main] StepDef - ConfirmOrder page message Matched
+[INFO ] 2023-10-19 21:05:41.207 [main] StepDef - ConfirmOrder page delievery message Matched

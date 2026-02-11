@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="Testing login functionality" time="40.086" tests="11" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\HP\OneDrive\Desktop\PlayWright\CUCUMBER_BDD_SWAG_LABS\target\test-classes;C:\Users\HP\OneDrive\Desktop\PlayWright\CUCUMBER_BDD_SWAG_LABS\target\classes;C:\Users\HP\.m2\repository\com\microsoft\playwright\playwright\1.38.0\playwright-1.38.0.jar;C:\Users\HP\.m2\repository\com\google\code\gson\gson\2.8.9\gson-2.8.9.jar;C:\Users\HP\.m2\repository\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar;C:\Users\HP\.m2\repository\com\microsoft\playwright\driver\1.38.0\driver-1.38.0.jar;C:\Users\HP\.m2\repository\com\microsoft\playwright\driver-bundle\1.38.0\driver-bundle-1.38.0.jar;C:\Users\HP\.m2\repository\junit\junit\4.13.1\junit-4.13.1.jar;C:\Users\HP\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\HP\.m2\repository\io\cucumber\cucumber-junit\7.14.0\cucumber-junit-7.14.0.jar;C:\Users\HP\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\HP\.m2\repository\io\cucumber\cucumber-core\7.14.0\cucumber-core-7.14.0.jar;C:\Users\HP\.m2\repository\io\cucumber\cucumber-gherkin\7.14.0\cucumber-gherkin-7.14.0.jar;C:\Users\HP\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.14.0\cucumber-gherkin-messages-7.14.0.jar;C:\Users\HP\.m2\repository\io\cucumber\gherkin\26.2.0\gherkin-26.2.0.jar;C:\Users\HP\.m2\repository\io\cucumber\messages\22.0.0\messages-22.0.0.jar;C:\Users\HP\.m2\repository\io\cucumber\tag-expressions\5.0.6\tag-expressions-5.0.6.jar;C:\Users\HP\.m2\repository\io\cucumber\cucumber-expressions\16.1.2\cucumber-expressions-16.1.2.jar;C:\Users\HP\.m2\repository\io\cucumber\datatable\7.14.0\datatable-7.14.0.jar;C:\Users\HP\.m2\repository\io\cucumber\cucumber-plugin\7.14.0\cucumber-plugin-7.14.0.jar;C:\Users\HP\.m2\repository\io\cucumber\docstring\7.14.0\docstring-7.14.0.jar;C:\Users\HP\.m2\repository\io\cucumber\html-formatter\20.4.0\html-formatter-20.4.0.jar;C:\Users\HP\.m2\repository\io\cucumber\junit-xml-formatter\0.2.0\junit-xml-formatter-0.2.0.jar;C:\Users\HP\.m2\repository\io\cucumber\ci-environment\9.2.0\ci-environment-9.2.0.jar;C:\Users\HP\.m2\repository\io\cucumber\cucumber-java\7.14.0\cucumber-java-7.14.0.jar;C:\Program Files\Java\jdk-11.0.16\lib\tools-1.5.0.jar;C:\Users\HP\.m2\repository\org\testng\testng\7.4.0\testng-7.4.0.jar;C:\Users\HP\.m2\repository\com\beust\jcommander\1.78\jcommander-1.78.jar;C:\Users\HP\.m2\repository\org\webjars\jquery\3.5.1\jquery-3.5.1.jar;C:\Users\HP\.m2\repository\io\cucumber\cucumber-testng\7.3.4\cucumber-testng-7.3.4.jar;C:\Users\HP\.m2\repository\org\apache\logging\log4j\log4j-api\2.20.0\log4j-api-2.20.0.jar;C:\Users\HP\.m2\repository\org\apache\logging\log4j\log4j-core\2.20.0\log4j-core-2.20.0.jar;C:\Users\HP\.m2\repository\log4j\log4j\1.2.17\log4j-1.2.17.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 10"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Users\HP\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_17.0.6.v20230204-1729\jre\bin"/>
+    <property name="sun.java.command" value="C:\Users\HP\AppData\Local\Temp\surefire9889817911209150327\surefirebooter-20231020114208261_3.jar C:\Users\HP\AppData\Local\Temp\surefire9889817911209150327 2023-10-20T11-42-08_037-jvmRun1 surefire-20231020114208261_1tmp surefire_0-20231020114208261_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\HP\OneDrive\Desktop\PlayWright\CUCUMBER_BDD_SWAG_LABS\target\test-classes;C:\Users\HP\OneDrive\Desktop\PlayWright\CUCUMBER_BDD_SWAG_LABS\target\classes;C:\Users\HP\.m2\repository\com\microsoft\playwright\playwright\1.38.0\playwright-1.38.0.jar;C:\Users\HP\.m2\repository\com\google\code\gson\gson\2.8.9\gson-2.8.9.jar;C:\Users\HP\.m2\repository\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar;C:\Users\HP\.m2\repository\com\microsoft\playwright\driver\1.38.0\driver-1.38.0.jar;C:\Users\HP\.m2\repository\com\microsoft\playwright\driver-bundle\1.38.0\driver-bundle-1.38.0.jar;C:\Users\HP\.m2\repository\junit\junit\4.13.1\junit-4.13.1.jar;C:\Users\HP\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\HP\.m2\repository\io\cucumber\cucumber-junit\7.14.0\cucumber-junit-7.14.0.jar;C:\Users\HP\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\HP\.m2\repository\io\cucumber\cucumber-core\7.14.0\cucumber-core-7.14.0.jar;C:\Users\HP\.m2\repository\io\cucumber\cucumber-gherkin\7.14.0\cucumber-gherkin-7.14.0.jar;C:\Users\HP\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.14.0\cucumber-gherkin-messages-7.14.0.jar;C:\Users\HP\.m2\repository\io\cucumber\gherkin\26.2.0\gherkin-26.2.0.jar;C:\Users\HP\.m2\repository\io\cucumber\messages\22.0.0\messages-22.0.0.jar;C:\Users\HP\.m2\repository\io\cucumber\tag-expressions\5.0.6\tag-expressions-5.0.6.jar;C:\Users\HP\.m2\repository\io\cucumber\cucumber-expressions\16.1.2\cucumber-expressions-16.1.2.jar;C:\Users\HP\.m2\repository\io\cucumber\datatable\7.14.0\datatable-7.14.0.jar;C:\Users\HP\.m2\repository\io\cucumber\cucumber-plugin\7.14.0\cucumber-plugin-7.14.0.jar;C:\Users\HP\.m2\repository\io\cucumber\docstring\7.14.0\docstring-7.14.0.jar;C:\Users\HP\.m2\repository\io\cucumber\html-formatter\20.4.0\html-formatter-20.4.0.jar;C:\Users\HP\.m2\repository\io\cucumber\junit-xml-formatter\0.2.0\junit-xml-formatter-0.2.0.jar;C:\Users\HP\.m2\repository\io\cucumber\ci-environment\9.2.0\ci-environment-9.2.0.jar;C:\Users\HP\.m2\repository\io\cucumber\cucumber-java\7.14.0\cucumber-java-7.14.0.jar;C:\Program Files\Java\jdk-11.0.16\lib\tools-1.5.0.jar;C:\Users\HP\.m2\repository\org\testng\testng\7.4.0\testng-7.4.0.jar;C:\Users\HP\.m2\repository\com\beust\jcommander\1.78\jcommander-1.78.jar;C:\Users\HP\.m2\repository\org\webjars\jquery\3.5.1\jquery-3.5.1.jar;C:\Users\HP\.m2\repository\io\cucumber\cucumber-testng\7.3.4\cucumber-testng-7.3.4.jar;C:\Users\HP\.m2\repository\org\apache\logging\log4j\log4j-api\2.20.0\log4j-api-2.20.0.jar;C:\Users\HP\.m2\repository\org\apache\logging\log4j\log4j-core\2.20.0\log4j-core-2.20.0.jar;C:\Users\HP\.m2\repository\log4j\log4j\1.2.17\log4j-1.2.17.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\HP"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2023-01-17"/>
+    <property name="java.home" value="C:\Users\HP\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_17.0.6.v20230204-1729\jre"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\HP\OneDrive\Desktop\PlayWright\CUCUMBER_BDD_SWAG_LABS"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\HP\AppData\Local\Temp\surefire9889817911209150327\surefirebooter-20231020114208261_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.6+10"/>
+    <property name="user.name" value="HP"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-17.0.6+10"/>
+    <property name="localRepository" value="C:\Users\HP\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\HP\AppData\Local\Temp\"/>
+    <property name="java.version" value="17.0.6"/>
+    <property name="user.dir" value="C:\Users\HP\OneDrive\Desktop\PlayWright\CUCUMBER_BDD_SWAG_LABS"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Users\HP\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_17.0.6.v20230204-1729\jre\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:/Users/HP/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_17.0.6.v20230204-1729/jre/bin/server;C:/Users/HP/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_17.0.6.v20230204-1729/jre/bin;C:\Program Files\Java\jdk-11.0.16\bin;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Java\jdk1.8.0_202\bin;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Program Files\nodejs\;C:\apache-maven-3.9.4\bin;C:\Program Files\Git\cmd;C:\Program Files\nodejs\node_modules;C:\Users\HP\AppData\Local\Android\Sdk\platform-tools;C:\Users\HP\AppData\Local\Android\Sdk\tools;C:\Users\HP\AppData\Local\Android\Sdk\build-tools;C:\Program Files\Android\Android Studio\bin;C:\Users\HP\.appium;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\HP\OneDrive\Desktop\jar\sikuli1\sikuli1\libs;C:\Users\HP\AppData\Local\Microsoft\WindowsApps;C:\Users\HP\AppData\Roaming\npm;C:\Users\HP\OneDrive\Desktop;;."/>
+    <property name="java.vm.info" value="mixed mode"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="17.0.6+10"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="Passing multiple login data #1" classname="performing data test" time="10.136">
+    <system-out><![CDATA[
+Scenario Outline: Passing multiple login data                 # src/test/resources/FeatureFile/login.feature:9
+[INFO ] 2023-10-20 11:42:19.771 [main] StepDef - Url Passed...
+  Given user should naviagate to "https://www.saucedemo.com/" # Com.QA.StepDefintion.StepDef.user_should_naviagate_to(java.lang.String)
+  When user should send 'standard_user' and 'secret_sauce'    # Com.QA.StepDefintion.StepDef.user_should_send_and(java.lang.String,java.lang.String)
+[INFO ] 2023-10-20 11:42:20.081 [main] StepDef - Clicked on login button
+  Then click on login button                                  # Com.QA.StepDefintion.StepDef.click_on_login_button()
+]]></system-out>
+  </testcase>
+  <testcase name="Passing multiple login data #2" classname="performing data test" time="3.574">
+    <system-out><![CDATA[
+Scenario Outline: Passing multiple login data                 # src/test/resources/FeatureFile/login.feature:10
+[INFO ] 2023-10-20 11:42:23.499 [main] StepDef - Url Passed...
+  Given user should naviagate to "https://www.saucedemo.com/" # Com.QA.StepDefintion.StepDef.user_should_naviagate_to(java.lang.String)
+  When user should send 'locked_out_user' and 'secret_sauce'  # Com.QA.StepDefintion.StepDef.user_should_send_and(java.lang.String,java.lang.String)
+[INFO ] 2023-10-20 11:42:23.699 [main] StepDef - Clicked on login button
+  Then click on login button                                  # Com.QA.StepDefintion.StepDef.click_on_login_button()
+]]></system-out>
+  </testcase>
+  <testcase name="Passing multiple login data #3" classname="performing data test" time="3.737">
+    <system-out><![CDATA[
+Scenario Outline: Passing multiple login data                 # src/test/resources/FeatureFile/login.feature:11
+[INFO ] 2023-10-20 11:42:27.168 [main] StepDef - Url Passed...
+  Given user should naviagate to "https://www.saucedemo.com/" # Com.QA.StepDefintion.StepDef.user_should_naviagate_to(java.lang.String)
+  When user should send 'problem_user' and 'secret_sauce'     # Com.QA.StepDefintion.StepDef.user_should_send_and(java.lang.String,java.lang.String)
+[INFO ] 2023-10-20 11:42:27.438 [main] StepDef - Clicked on login button
+  Then click on login button                                  # Com.QA.StepDefintion.StepDef.click_on_login_button()
+]]></system-out>
+  </testcase>
+  <testcase name="Passing multiple login data #4" classname="performing data test" time="8.911">
+    <system-out><![CDATA[
+Scenario Outline: Passing multiple login data                        # src/test/resources/FeatureFile/login.feature:12
+[INFO ] 2023-10-20 11:42:31.050 [main] StepDef - Url Passed...
+  Given user should naviagate to "https://www.saucedemo.com/"        # Com.QA.StepDefintion.StepDef.user_should_naviagate_to(java.lang.String)
+  When user should send 'performance_glitch_user' and 'secret_sauce' # Com.QA.StepDefintion.StepDef.user_should_send_and(java.lang.String,java.lang.String)
+[INFO ] 2023-10-20 11:42:36.349 [main] StepDef - Clicked on login button
+  Then click on login button                                         # Com.QA.StepDefintion.StepDef.click_on_login_button()
+]]></system-out>
+  </testcase>
+  <testcase name="Passing multiple login data #5" classname="performing data test" time="4.225">
+    <system-out><![CDATA[
+Scenario Outline: Passing multiple login data                 # src/test/resources/FeatureFile/login.feature:13
+[INFO ] 2023-10-20 11:42:40.314 [main] StepDef - Url Passed...
+  Given user should naviagate to "https://www.saucedemo.com/" # Com.QA.StepDefintion.StepDef.user_should_naviagate_to(java.lang.String)
+  When user should send 'error_user' and 'secret_sauce'       # Com.QA.StepDefintion.StepDef.user_should_send_and(java.lang.String,java.lang.String)
+[INFO ] 2023-10-20 11:42:40.577 [main] StepDef - Clicked on login button
+  Then click on login button                                  # Com.QA.StepDefintion.StepDef.click_on_login_button()
+]]></system-out>
+  </testcase>
+  <testcase name="Passing multiple login data #6" classname="performing data test" time="4.337">
+    <system-out><![CDATA[
+Scenario Outline: Passing multiple login data                 # src/test/resources/FeatureFile/login.feature:14
+[INFO ] 2023-10-20 11:42:44.606 [main] StepDef - Url Passed...
+  Given user should naviagate to "https://www.saucedemo.com/" # Com.QA.StepDefintion.StepDef.user_should_naviagate_to(java.lang.String)
+  When user should send 'visual_user' and 'secret_sauce'      # Com.QA.StepDefintion.StepDef.user_should_send_and(java.lang.String,java.lang.String)
+[INFO ] 2023-10-20 11:42:44.916 [main] StepDef - Clicked on login button
+  Then click on login button                                  # Com.QA.StepDefintion.StepDef.click_on_login_button()
+]]></system-out>
+  </testcase>
+  <testcase name="Login Common for all scenarios" classname="Testing login functionality" time="4.101">
+    <system-out><![CDATA[
+@login
+Scenario: Login Common for all scenarios                           # src/test/resources/FeatureFile/swag.feature:3
+[INFO ] 2023-10-20 11:42:48.669 [main] StepDef - Url Passed...
+  Given user should naviagate to "https://www.saucedemo.com/"      # Com.QA.StepDefintion.StepDef.user_should_naviagate_to(java.lang.String)
+Title : Swag Labs
+[INFO ] 2023-10-20 11:42:48.695 [main] StepDef - Login title Matched
+  When user validate title of LoginPage "Swag Labs"                # Com.QA.StepDefintion.StepDef.user_validate_title_of_login_page(java.lang.String)
+url : https://www.saucedemo.com/
+[INFO ] 2023-10-20 11:42:48.696 [main] StepDef - Login url Matched
+  When user validate url of LoginPage "https://www.saucedemo.com/" # Com.QA.StepDefintion.StepDef.user_validate_url_of_login_page(java.lang.String)
+Accepted usernames are:
+standard_user
+locked_out_user
+problem_user
+performance_glitch_user
+error_user
+visual_user
+
+Password for all users:
+secret_sauce
+[INFO ] 2023-10-20 11:42:48.760 [main] StepDef - Login username password Matched
+  Then user Should verify Accepted username and password           # Com.QA.StepDefintion.StepDef.user_should_verify_accepted_username_and_password()
+[INFO ] 2023-10-20 11:42:48.858 [main] StepDef - Succesfully Passed login details
+  When user should perform login                                   # Com.QA.StepDefintion.StepDef.user_sould_perform_login()
+[INFO ] 2023-10-20 11:42:49.027 [main] StepDef - Clicked on login button
+  Then click on login button                                       # Com.QA.StepDefintion.StepDef.click_on_login_button()
+]]></system-out>
+  </testcase>
+  <testcase name="Product Page validattion" classname="Testing login functionality" time="0.568">
+    <system-out><![CDATA[
+@product
+Scenario: Product Page validattion                                                         # src/test/resources/FeatureFile/swag.feature:12
+[INFO ] 2023-10-20 11:42:49.107 [main] StepDef - Product Page title Matched
+  Given user should validate Product page title "Swag Labs"                                # Com.QA.StepDefintion.StepDef.user_should_validate_product_page_title(java.lang.String)
+url : https://www.saucedemo.com/inventory.html
+[INFO ] 2023-10-20 11:42:49.108 [main] StepDef - Product Page url Matched
+  When user should validate Product page url as "https://www.saucedemo.com/inventory.html" # Com.QA.StepDefintion.StepDef.user_should_validate_product_page_url_as(java.lang.String)
+Swag Labs
+[INFO ] 2023-10-20 11:42:49.127 [main] StepDef - product page logo Matched
+  When user should validate product page logo                                              # Com.QA.StepDefintion.StepDef.user_should_validate_product_page_logo()
+Name (A to Z)
+Name (Z to A)
+Price (low to high)
+Price (high to low)
+[INFO ] 2023-10-20 11:42:49.137 [main] StepDef - validated all product filter text
+  And user check Product Filter text                                                       # Com.QA.StepDefintion.StepDef.user_check_product_filter_text()
+Total Links in Footer : 3
+Twitter
+Facebook
+LinkedIn
+[INFO ] 2023-10-20 11:42:49.147 [main] StepDef - validated all product footer text
+  Then user check footer links                                                             # Com.QA.StepDefintion.StepDef.user_check_footer_links()
+Sauce Labs Backpackcarry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.$29.99Add to cart
+[INFO ] 2023-10-20 11:42:49.169 [main] StepDef - product page products Matched
+  When user check products on page                                                         # Com.QA.StepDefintion.StepDef.user_check_products_on_page()
+[INFO ] 2023-10-20 11:42:49.291 [main] StepDef - click on product link
+  And user will click on product                                                           # Com.QA.StepDefintion.StepDef.user_will_click_on_product()
+Price of Product : $29.99
+[INFO ] 2023-10-20 11:42:49.298 [main] StepDef - product price matched
+  And user user will verify product price                                                  # Com.QA.StepDefintion.StepDef.user_user_will_verify_product_price()
+[INFO ] 2023-10-20 11:42:49.520 [main] StepDef - click on continue shopping button
+  Then user click on continueShooping button                                               # Com.QA.StepDefintion.StepDef.user_click_on_continue_shooping_button()
+[INFO ] 2023-10-20 11:42:49.528 [main] StepDef - product in cart Matched
+  When user verify product in cart                                                         # Com.QA.StepDefintion.StepDef.user_verify_product_in_cart()
+[INFO ] 2023-10-20 11:42:49.595 [main] StepDef - click on checkout button
+  Then user click on checkout button                                                       # Com.QA.StepDefintion.StepDef.user_click_on_checkout_button()
+]]></system-out>
+  </testcase>
+  <testcase name="Address Page Validation" classname="Testing login functionality" time="0.226">
+    <system-out><![CDATA[
+@address
+Scenario: Address Page Validation                                                        # src/test/resources/FeatureFile/swag.feature:26
+[INFO ] 2023-10-20 11:42:49.608 [main] StepDef - Address Page title Matched
+  Given user verify AddressPage title "Swag Labs"                                        # Com.QA.StepDefintion.StepDef.user_verify_address_page_title(java.lang.String)
+[INFO ] 2023-10-20 11:42:49.609 [main] StepDef - Address url title Matched
+  When user verify AddressPage url as "https://www.saucedemo.com/checkout-step-one.html" # Com.QA.StepDefintion.StepDef.user_verify_address_page_url_as(java.lang.String)
+Address Page Logo :Swag Labs
+[INFO ] 2023-10-20 11:42:49.619 [main] StepDef - Address Page logo found
+  And user verify AddressPage Logo                                                       # Com.QA.StepDefintion.StepDef.user_verify_address_page_logo()
+Address Page Header :Checkout: Your Information
+[INFO ] 2023-10-20 11:42:49.626 [main] StepDef - Address Page header found
+  And user  verify AddressPage Header                                                    # Com.QA.StepDefintion.StepDef.user_verify_address_page_header()
+Twitter
+Facebook
+LinkedIn
+[INFO ] 2023-10-20 11:42:49.632 [main] StepDef - validated footer links
+  Then user verify Address page Footer links                                             # Com.QA.StepDefintion.StepDef.user_verify_address_page_footer_links()
+[INFO ] 2023-10-20 11:42:49.818 [main] StepDef - Succesfully validated address Details
+  Then user should enter Address Details                                                 # Com.QA.StepDefintion.StepDef.user_should_enter_address_details()
+]]></system-out>
+  </testcase>
+  <testcase name="Payment Page Validation" classname="Testing login functionality" time="0.125">
+    <system-out><![CDATA[
+@payment
+Scenario: Payment Page Validation                                                        # src/test/resources/FeatureFile/swag.feature:35
+[INFO ] 2023-10-20 11:42:49.836 [main] StepDef - Payment Page title Matched
+  Given user verify PaymentPage title "Swag Labs"                                        # Com.QA.StepDefintion.StepDef.user_verify_payment_page_title(java.lang.String)
+[INFO ] 2023-10-20 11:42:49.837 [main] StepDef - Payment Page url Matched
+  When user verify PaymentPage url as "https://www.saucedemo.com/checkout-step-two.html" # Com.QA.StepDefintion.StepDef.user_verify_payment_page_url_as(java.lang.String)
+Address Page Logo :Swag Labs
+[INFO ] 2023-10-20 11:42:49.846 [main] StepDef - Payment Page logo found
+  And user verify PaymentPage Logo                                                       # Com.QA.StepDefintion.StepDef.user_verify_payment_page_logo()
+Address Page Header :Checkout: Overview
+[INFO ] 2023-10-20 11:42:49.854 [main] StepDef - Payment Page Header found
+  And user  verify PaymentPage Header                                                    # Com.QA.StepDefintion.StepDef.user_verify_payment_page_header()
+Twitter
+Facebook
+LinkedIn
+[INFO ] 2023-10-20 11:42:49.860 [main] StepDef - validated payment page footer links
+  Then user verify PaymentPage  Footer links                                             # Com.QA.StepDefintion.StepDef.user_verify_payment_page_footer_links()
+SauceCard #31337
+[INFO ] 2023-10-20 11:42:49.870 [main] StepDef - Payment Page information found
+  When user verify Payment information                                                   # Com.QA.StepDefintion.StepDef.user_verify_payment_information()
+Free Pony Express Delivery!
+[INFO ] 2023-10-20 11:42:49.877 [main] StepDef - Payment Page Shippinginformation found
+  And user verify shipping information                                                   # Com.QA.StepDefintion.StepDef.user_verify_shipping_information()
+[INFO ] 2023-10-20 11:42:49.947 [main] StepDef - Payment Page price Matched
+  Then user verify payment price on page                                                 # Com.QA.StepDefintion.StepDef.user_verify_payment_price_on_page()
+]]></system-out>
+  </testcase>
+  <testcase name="Confirm Order Page Validation" classname="Testing login functionality" time="0.053">
+    <system-out><![CDATA[
+@confirmOrder
+Scenario: Confirm Order Page Validation                                                       # src/test/resources/FeatureFile/swag.feature:46
+[INFO ] 2023-10-20 11:42:49.967 [main] StepDef - ConfirmOrder Page title Matched
+  Given user verify ConfirmOrderPage title "Swag Labs"                                        # Com.QA.StepDefintion.StepDef.user_verify_confirm_order_page_title(java.lang.String)
+[INFO ] 2023-10-20 11:42:49.968 [main] StepDef - ConfirmOrder url  Matched
+  When user verify ConfirmOrderPage url as "https://www.saucedemo.com/checkout-complete.html" # Com.QA.StepDefintion.StepDef.user_verify_confirm_order_page_url_as(java.lang.String)
+[INFO ] 2023-10-20 11:42:49.972 [main] StepDef - ConfirmOrder page logo Matched
+  And user verify ConfirmOrderPage Logo                                                       # Com.QA.StepDefintion.StepDef.user_verify_confirm_order_page_logo()
+[INFO ] 2023-10-20 11:42:49.975 [main] StepDef - ConfirmOrder page header Matched
+  And user  verify ConfirmOrderPage Header                                                    # Com.QA.StepDefintion.StepDef.user_verify_confirm_order_page_header()
+Twitter
+Facebook
+LinkedIn
+[INFO ] 2023-10-20 11:42:49.983 [main] StepDef - validated footer links
+  Then user verify ConfirmOrderPage  Footer links                                             # Com.QA.StepDefintion.StepDef.user_verify_confirm_order_page_footer_links()
+Thank you for your order!
+[INFO ] 2023-10-20 11:42:49.991 [main] StepDef - ConfirmOrder page message Matched
+  When user verify ConfirmOrderPage message                                                   # Com.QA.StepDefintion.StepDef.user_verify_confirm_order_page_message()
+Your order has been dispatched, and will arrive just as fast as the pony can get there!
+[INFO ] 2023-10-20 11:42:49.999 [main] StepDef - ConfirmOrder page delievery message Matched
+  Then user verify ConfirmOrderPage Delievery message                                         # Com.QA.StepDefintion.StepDef.user_verify_confirm_order_page_delievery_message()
+]]></system-out>
+  </testcase>
+</testsuite>

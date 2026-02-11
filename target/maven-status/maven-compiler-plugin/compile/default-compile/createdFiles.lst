@@ -1,0 +1,8 @@
+Com\QA\Pages\ProductPage.class
+Com\QA\Utilities\AddressDataReader.class
+Com\QA\Endpoints\Routes.class
+Com\QA\Pages\PaymentPage.class
+Com\QA\Pages\ConfirmedOrderPage.class
+Com\QA\Pages\LoginPage.class
+Com\QA\Pages\AddressPage.class
+Com\QA\Utilities\PropertyReader.class
